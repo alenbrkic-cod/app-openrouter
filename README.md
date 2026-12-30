@@ -11,7 +11,7 @@ Install it from the Möbius App Store, or paste this manifest address into
 **Install from link**:
 
 ```
-https://raw.githubusercontent.com/mobius-os/app-openrouter/main/mobius.json
+https://raw.githubusercontent.com/alenbrkic-cod/app-openrouter/main/mobius.json
 ```
 
 Then open the app, press **Connect OpenRouter** and paste a key from
